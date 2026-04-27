@@ -1,0 +1,18 @@
+@import "tailwindcss" source("../");
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  background: #000;
+  color-scheme: dark;
+}
+
+body {
+  @apply m-0;
+  background: #000;
+  font-family: 'Courier New', Consolas, 'Liberation Mono', monospace;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
